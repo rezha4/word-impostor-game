@@ -86,6 +86,8 @@ export default function App() {
               <h2>
                 {/* player may be assigned the first or second word,
                 to make the word DB more variative esp for the devs */}
+                {currentPlayer === impostor && <span className="text-sm font-normal text-red-700">you are the impostor! heres your word:</span>}
+                <br />
                 {currentPlayer === impostor
                   ? word?.[impostor % 2 === 0 ? "second" : "first"]
                   : word?.[impostor % 2 === 0 ? "first" : "second"]}
